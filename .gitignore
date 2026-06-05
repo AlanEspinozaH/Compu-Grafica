@@ -1,0 +1,108 @@
+# Entornos virtuales
+
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Caches de herramientas
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Builds / distribución
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# VS Code
+
+# Recomendación:
+
+# No ignorar toda la carpeta .vscode/ si quieres compartir configuraciones útiles.
+
+# Ignorar solo archivos locales si los creas.
+
+.vscode/settings.local.json
+.vscode/*.code-workspace
+
+# Code Runner
+
+tempCodeRunnerFile.py
+
+# Sistema operativo
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Archivos temporales
+
+*.tmp
+*.bak
+*.swp
+
+# Variables de entorno
+
+.env
+.env.*
+
+# Streamlit secrets
+
+.streamlit/secrets.toml
+
+# Archivos generados
+
+output/
+outputs/
+results/
+resultados/
+
+# Videos generados o pesados
+
+# Descomenta si decides NO versionar videos.
+
+# *.mp4
+
+# *.avi
+
+# *.mov
+
+# *.mkv
+
+# Modelos pesados
+
+# Descomenta si decides NO versionar modelos entrenados.
+
+# *.h5
+
+# *.keras
+
+# *.onnx
+
+# *.pt
+
+# *.pth
+
+# OpenCV / capturas temporales
+
+captures/
+screenshots/
+frames/
